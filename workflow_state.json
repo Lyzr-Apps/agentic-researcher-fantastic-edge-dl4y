@@ -1,0 +1,47 @@
+{
+  "agents": {
+    "research_pipeline_coordinator": {
+      "agent_id": "69995f81746ef9435cac7e80",
+      "type": "manager"
+    },
+    "paper_discovery_agent": {
+      "agent_id": "69995f6a1b86f70befdb2349",
+      "type": "sub-agent"
+    },
+    "classification_metadata_agent": {
+      "agent_id": "69995f4e72a2e3b0eaab96e5",
+      "type": "sub-agent"
+    },
+    "benchmark_sota_validator": {
+      "agent_id": "69995f4e0ab3a50ca2485423",
+      "type": "sub-agent"
+    },
+    "reproducibility_scorer": {
+      "agent_id": "69995f4e72a2e3b0eaab96e7",
+      "type": "sub-agent"
+    },
+    "citation_velocity_analyzer": {
+      "agent_id": "69995fbe746ef9435cac7ea3",
+      "type": "independent"
+    },
+    "sota_timeline_trend": {
+      "agent_id": "69995fbebdf6b4ca4c1beeaa",
+      "type": "independent"
+    },
+    "domain_comparison": {
+      "agent_id": "69995fbe33bee1a8dbeac304",
+      "type": "independent"
+    },
+    "dashboard_insights": {
+      "agent_id": "69995fbf746ef9435cac7ea7",
+      "type": "independent",
+      "file_output": true
+    }
+  },
+  "schedule": {
+    "schedule_id": "69995fc8399dfadeac37e283",
+    "agent_id": "69995f81746ef9435cac7e80",
+    "cron_expression": "0 8 * * 1",
+    "timezone": "UTC"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "agent_name": "Domain Comparison Agent",
+  "agent_id": "69995fbe33bee1a8dbeac304",
+  "description": "For a selected paper, generates structured comparison table, radar chart data, efficiency vs performance scatter data, and leaderboard rank position.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "paper_title": "string",
+    "comparison_table": [
+      {
+        "benchmark": "string",
+        "paper_score": "string",
+        "current_best": "string",
+        "current_best_paper": "string",
+        "delta": "string",
+        "sota_status": "string"
+      }
+    ],
+    "radar_chart_data": {
+      "labels": "string",
+      "paper_scores": "string",
+      "domain_averages": "string"
+    },
+    "scatter_data": "string",
+    "leaderboard_position": {
+      "overall_rank": "string",
+      "total_papers": "string",
+      "per_benchmark_ranks": "string"
+    },
+    "overall_sota_classification": "string",
+    "analysis_summary": "string"
+  },
+  "example_response": {
+    "paper_title": "sample string",
+    "comparison_table": [
+      {
+        "benchmark": "sample string",
+        "paper_score": "sample string",
+        "current_best": "sample string",
+        "current_best_paper": "sample string",
+        "delta": "sample string",
+        "sota_status": "sample string"
+      }
+    ],
+    "radar_chart_data": {
+      "labels": "sample string",
+      "paper_scores": "sample string",
+      "domain_averages": "sample string"
+    },
+    "scatter_data": "sample string",
+    "leaderboard_position": {
+      "overall_rank": "sample string",
+      "total_papers": "sample string",
+      "per_benchmark_ranks": "sample string"
+    },
+    "overall_sota_classification": "sample string",
+    "analysis_summary": "sample string"
+  }
+}

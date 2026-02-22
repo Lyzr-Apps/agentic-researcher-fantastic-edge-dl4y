@@ -1,0 +1,64 @@
+{
+  "agent_name": "Dashboard Insights Agent",
+  "agent_id": "69995fbf746ef9435cac7ea7",
+  "description": "Synthesizes domain health metrics across all subscribed topics: innovation velocity, saturation score, benchmark churn rate, lab concentration index, model size inflation rate. Generates downloadable summary reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "report_date": "string",
+    "domain_health_metrics": [
+      {
+        "domain": "string",
+        "innovation_velocity": "number",
+        "saturation_score": "number",
+        "benchmark_churn_rate": "string",
+        "lab_concentration_index": "number",
+        "model_size_inflation": "string",
+        "health_status": "string"
+      }
+    ],
+    "cross_domain_trends": "string",
+    "strategic_recommendations": "string",
+    "weekly_highlights": {
+      "most_impactful_paper": "string",
+      "biggest_sota_improvement": "string",
+      "most_reproducible": "string",
+      "breakout_candidate": "string"
+    },
+    "executive_summary": "string"
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "report_date": "sample string",
+    "domain_health_metrics": [
+      {
+        "domain": "sample string",
+        "innovation_velocity": 0,
+        "saturation_score": 0,
+        "benchmark_churn_rate": "sample string",
+        "lab_concentration_index": 0,
+        "model_size_inflation": "sample string",
+        "health_status": "sample string"
+      }
+    ],
+    "cross_domain_trends": "sample string",
+    "strategic_recommendations": "sample string",
+    "weekly_highlights": {
+      "most_impactful_paper": "sample string",
+      "biggest_sota_improvement": "sample string",
+      "most_reproducible": "sample string",
+      "breakout_candidate": "sample string"
+    },
+    "executive_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

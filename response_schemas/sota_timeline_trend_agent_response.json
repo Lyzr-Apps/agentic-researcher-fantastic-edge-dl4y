@@ -1,0 +1,68 @@
+{
+  "agent_name": "SOTA Timeline & Trend Agent",
+  "agent_id": "69995fbebdf6b4ca4c1beeaa",
+  "description": "Generates SOTA timeline data for selected benchmarks over 18 months: improvement events, lab attribution, magnitude, velocity per quarter, lab dominance distribution.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "benchmark_name": "string",
+    "timeline_events": [
+      {
+        "date": "string",
+        "paper_title": "string",
+        "lab": "string",
+        "score": "string",
+        "delta": "string",
+        "model_name": "string",
+        "model_size": "string"
+      }
+    ],
+    "velocity_metrics": {
+      "improvements_per_quarter": "string",
+      "avg_improvement_magnitude": "string",
+      "avg_days_between_improvements": "string",
+      "trend_direction": "string"
+    },
+    "lab_dominance": [
+      {
+        "lab": "string",
+        "improvements_count": "number",
+        "percentage": "string",
+        "current_leader": "boolean"
+      }
+    ],
+    "saturation_analysis": "string",
+    "trend_summary": "string"
+  },
+  "example_response": {
+    "benchmark_name": "sample string",
+    "timeline_events": [
+      {
+        "date": "sample string",
+        "paper_title": "sample string",
+        "lab": "sample string",
+        "score": "sample string",
+        "delta": "sample string",
+        "model_name": "sample string",
+        "model_size": "sample string"
+      }
+    ],
+    "velocity_metrics": {
+      "improvements_per_quarter": "sample string",
+      "avg_improvement_magnitude": "sample string",
+      "avg_days_between_improvements": "sample string",
+      "trend_direction": "sample string"
+    },
+    "lab_dominance": [
+      {
+        "lab": "sample string",
+        "improvements_count": 0,
+        "percentage": "sample string",
+        "current_leader": false
+      }
+    ],
+    "saturation_analysis": "sample string",
+    "trend_summary": "sample string"
+  }
+}

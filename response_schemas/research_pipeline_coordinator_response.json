@@ -1,0 +1,76 @@
+{
+  "agent_name": "Research Pipeline Coordinator",
+  "agent_id": "69995f81746ef9435cac7e80",
+  "description": "Orchestrates the end-to-end paper discovery, classification, metadata extraction, SOTA validation, and reproducibility scoring pipeline. Routes tasks to sub-agents and aggregates structured results.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_status": "string",
+    "total_papers_discovered": "number",
+    "domains_searched": "string",
+    "domain_summaries": [
+      {
+        "domain": "string",
+        "paper_count": "number",
+        "sota_claims": "number",
+        "avg_reproducibility": "number",
+        "top_paper": "string",
+        "leading_lab": "string"
+      }
+    ],
+    "papers": [
+      {
+        "title": "string",
+        "authors": "string",
+        "arxiv_id": "string",
+        "primary_domain": "string",
+        "institution": "string",
+        "publication_type": "string",
+        "summary_bullets": "string",
+        "benchmarks_mentioned": "string",
+        "sota_status": "string",
+        "reproducibility_score": "number",
+        "code_available": "boolean",
+        "code_link": "string",
+        "pdf_link": "string"
+      }
+    ],
+    "sota_highlights": "string",
+    "execution_timestamp": "string"
+  },
+  "example_response": {
+    "pipeline_status": "sample string",
+    "total_papers_discovered": 0,
+    "domains_searched": "sample string",
+    "domain_summaries": [
+      {
+        "domain": "sample string",
+        "paper_count": 0,
+        "sota_claims": 0,
+        "avg_reproducibility": 0,
+        "top_paper": "sample string",
+        "leading_lab": "sample string"
+      }
+    ],
+    "papers": [
+      {
+        "title": "sample string",
+        "authors": "sample string",
+        "arxiv_id": "sample string",
+        "primary_domain": "sample string",
+        "institution": "sample string",
+        "publication_type": "sample string",
+        "summary_bullets": "sample string",
+        "benchmarks_mentioned": "sample string",
+        "sota_status": "sample string",
+        "reproducibility_score": 0,
+        "code_available": false,
+        "code_link": "sample string",
+        "pdf_link": "sample string"
+      }
+    ],
+    "sota_highlights": "sample string",
+    "execution_timestamp": "sample string"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "Citation Velocity Analyzer Agent",
+  "agent_id": "69995fbe746ef9435cac7ea3",
+  "description": "Analyzes citation velocity for a selected paper: 7-day and 30-day counts, acceleration rate, GitHub stars growth, social mentions. Classifies impact trajectory and predicts breakout probability.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "paper_title": "string",
+    "arxiv_id": "string",
+    "citations_7day": "number",
+    "citations_30day": "number",
+    "total_citations": "number",
+    "acceleration_rate": "string",
+    "github_stars": "number",
+    "github_forks": "number",
+    "github_last_commit": "string",
+    "social_mentions": "string",
+    "classification": "string",
+    "breakout_probability": "number",
+    "confidence_level": "string",
+    "domain_median_comparison": "string",
+    "analysis_summary": "string"
+  },
+  "example_response": {
+    "paper_title": "sample string",
+    "arxiv_id": "sample string",
+    "citations_7day": 0,
+    "citations_30day": 0,
+    "total_citations": 0,
+    "acceleration_rate": "sample string",
+    "github_stars": 0,
+    "github_forks": 0,
+    "github_last_commit": "sample string",
+    "social_mentions": "sample string",
+    "classification": "sample string",
+    "breakout_probability": 0,
+    "confidence_level": "sample string",
+    "domain_median_comparison": "sample string",
+    "analysis_summary": "sample string"
+  }
+}
